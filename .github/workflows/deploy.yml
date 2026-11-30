@@ -1,5 +1,5 @@
 
-name: Deploy Task 1 Portfolio
+name: Deploy Internship Projects
 
 on:
   push:
@@ -32,10 +32,17 @@ jobs:
         with:
           enablement: true
 
-      - name: Upload portfolio files
+      - name: Prepare website
+        run: |
+          mkdir public
+          cp -r Task-1-Personal-Portfolio/* public/
+          mkdir -p public/Task-2-TaskFlow
+          cp -r Task-2-TaskFlow/* public/Task-2-TaskFlow/
+
+      - name: Upload website files
         uses: actions/upload-pages-artifact@v3
         with:
-          path: Task-1-Personal-Portfolio
+          path: public
 
       - name: Deploy to GitHub Pages
         id: deployment
