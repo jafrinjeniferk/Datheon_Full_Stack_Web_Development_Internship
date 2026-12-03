@@ -159,6 +159,21 @@ jobs:
                   padding: 10px;
                 }
               }
+
+              .card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card p {
+  flex-grow: 1;
+}
+
+.card .btn {
+  align-self: flex-start;
+}
+
+
             </style>
           </head>
 
