@@ -99,6 +99,8 @@ jobs:
               }
 
               .card {
+                display: flex;
+                flex-direction: column;
                 background: rgba(255,255,255,0.08);
                 border: 1px solid rgba(255,255,255,0.15);
                 border-radius: 20px;
@@ -127,10 +129,12 @@ jobs:
                 line-height: 1.6;
                 min-height: 80px;
                 margin-bottom: 24px;
+                flex-grow: 1;
               }
 
               .btn {
                 display: inline-block;
+                align-self: flex-start;
                 text-decoration: none;
                 background: #818cf8;
                 color: #0f172a;
@@ -159,21 +163,6 @@ jobs:
                   padding: 10px;
                 }
               }
-
-              .card {
-  display: flex;
-  flex-direction: column;
-}
-
-.card p {
-  flex-grow: 1;
-}
-
-.card .btn {
-  align-self: flex-start;
-}
-
-
             </style>
           </head>
 
