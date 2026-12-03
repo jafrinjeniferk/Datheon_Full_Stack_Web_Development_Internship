@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10172a">
+    <title>WeatherScope | Your World. Your Weather.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+
+        <header class="header">
+            <a href="#" class="brand">
+                <span class="brand-icon">🌤️</span>
+                <span>Weather<span class="brand-highlight">Scope</span></span>
+            </a>
+
+            <div class="header-actions">
+                <button id="timeToggle" class="header-btn">12-hour</button>
+                <button id="themeToggle" class="header-btn">☀️ Light Mode</button>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <p class="eyebrow">YOUR PERSONAL WEATHER DASHBOARD</p>
+                <h1>Your World. Your Weather.</h1>
+                <p class="hero-description">
+                    Explore real-time weather conditions and forecasts around the world.
+                </p>
+
+                <div class="search-box">
+                    <span class="search-icon">⌕</span>
+                    <input
+                        type="text"
+                        id="cityInput"
+                        placeholder="Search for a city..."
+                        autocomplete="off"
+                    >
+                    <button id="searchBtn">Search →</button>
+                </div>
+
+                <p id="message" class="message" role="status"></p>
+            </section>
+
+            <section class="weather-layout">
+                <div class="current-weather card">
+                    <div class="weather-top">
+                        <div>
+                            <p class="eyebrow">CURRENT WEATHER</p>
+                            <h2 id="cityName">Search for a city</h2>
+                            <p id="date">Your weather starts here</p>
+                        </div>
+                        <span class="live-indicator">LIVE</span>
+                    </div>
+
+                    <div class="temperature-area">
+                        <img id="weatherIcon" src="" alt="Weather icon">
+                        <div>
+                            <h2 id="temperature">--°C</h2>
+                            <p id="weatherDescription">Waiting for location</p>
+                        </div>
+                    </div>
+
+                    <div class="weather-divider"></div>
+
+                    <div class="weather-details">
+                        <div class="detail-item">
+                            <span>🌡️</span>
+                            <div>
+                                <p>Feels Like</p>
+                                <h3 id="feelsLike">--°C</h3>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>💧</span>
+                            <div>
+                                <p>Humidity</p>
+                                <h3 id="humidity">--%</h3>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>💨</span>
+                            <div>
+                                <p>Wind Speed</p>
+                                <h3 id="windSpeed">-- km/h</h3>
+                            </div>
+                        </div>
+
+                        <div class="detail-item">
+                            <span>📊</span>
+                            <div>
+                                <p>Pressure</p>
+                                <h3 id="pressure">-- hPa</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="forecast-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">PLAN AHEAD</p>
+                        <h2>5-Day Forecast</h2>
+                    </div>
+                </div>
+
+                <div id="forecastContainer" class="forecast-grid">
+                    <div class="forecast-placeholder">
+                        Search for a city to view its forecast.
+                    </div>
+                </div>
+            </section>
+
+            <section class="map-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">EXPLORE THE WORLD</p>
+                        <h2>Interactive Weather Map</h2>
+                    </div>
+                    <span class="map-badge">🌍 LIVE MAP</span>
+                </div>
+
+                <div class="map-card card">
+                    <div class="map-heading">
+                        <div>
+                            <h3 id="mapCityName">Explore the world</h3>
+                            <p>Search for a city to locate it on the map.</p>
+                        </div>
+                        <span class="map-pin-label">📍 City location</span>
+                    </div>
+
+                    <div class="map-controls">
+                        <button class="map-layer-btn active" data-layer="base">
+                            🗺️ Normal
+                        </button>
+                        <button class="map-layer-btn" data-layer="clouds">
+                            ☁️ Clouds
+                        </button>
+                        <button class="map-layer-btn" data-layer="rain">
+                            🌧️ Rainfall
+                        </button>
+                    </div>
+
+                    <div class="map-legend" id="mapLegend">
+                        <span class="legend-dot normal-dot"></span>
+                        <span id="legendText">Normal map view</span>
+                    </div>
+
+                    <p id="mapMessage" class="map-message">
+                        Search for a city and select a weather layer.
+                    </p>
+
+                    <div id="weatherMap" aria-label="Interactive weather map"></div>
+
+                    <p class="map-attribution">
+                        Map data © OpenStreetMap contributors / CARTO.
+                        Weather overlays © OpenWeatherMap.
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="brand footer-brand">
+                🌤️ Weather<span class="brand-highlight">Scope</span>
+            </div>
+            <p>Your World. Your Weather. Your Forecast.</p>
+            <p>Weather data powered by OpenWeatherMap.</p>
+        </footer>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
