@@ -36,9 +36,11 @@ jobs:
         run: |
           mkdir -p public/Task-1-Personal-Portfolio
           mkdir -p public/Task-2-TaskFlow
+          mkdir -p public/Task-3-Weather-App
 
           cp -r Task-1-Personal-Portfolio/. public/Task-1-Personal-Portfolio/
           cp -r Task-2-TaskFlow/. public/Task-2-TaskFlow/
+          cp -r Task-3-Weather-App/. public/Task-3-Weather-App/
 
           cat > public/index.html <<'EOF'
           <!DOCTYPE html>
@@ -47,6 +49,7 @@ jobs:
             <meta charset="UTF-8">
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
             <title>Datheon Internship Projects</title>
+
             <style>
               * {
                 margin: 0;
@@ -66,7 +69,7 @@ jobs:
               }
 
               .container {
-                max-width: 900px;
+                max-width: 1100px;
                 width: 100%;
                 text-align: center;
               }
@@ -96,6 +99,8 @@ jobs:
               }
 
               .card {
+                display: flex;
+                flex-direction: column;
                 background: rgba(255,255,255,0.08);
                 border: 1px solid rgba(255,255,255,0.15);
                 border-radius: 20px;
@@ -115,6 +120,7 @@ jobs:
               }
 
               .card h2 {
+                font-size: 22px;
                 margin-bottom: 12px;
               }
 
@@ -123,16 +129,19 @@ jobs:
                 line-height: 1.6;
                 min-height: 80px;
                 margin-bottom: 24px;
+                flex-grow: 1;
               }
 
               .btn {
                 display: inline-block;
+                align-self: flex-start;
                 text-decoration: none;
                 background: #818cf8;
                 color: #0f172a;
                 padding: 12px 20px;
                 border-radius: 10px;
                 font-weight: bold;
+                transition: 0.3s;
               }
 
               .btn:hover {
@@ -144,18 +153,33 @@ jobs:
                 color: #94a3b8;
                 font-size: 13px;
               }
+
+              @media (max-width: 600px) {
+                h1 {
+                  font-size: 32px;
+                }
+
+                .container {
+                  padding: 10px;
+                }
+              }
             </style>
           </head>
+
           <body>
             <div class="container">
+
               <div class="tag">DATHEON · FULL STACK WEB DEVELOPMENT</div>
+
               <h1>My Internship Projects</h1>
+
               <p class="subtitle">
                 Projects developed as part of my Full Stack Web Development Internship.
                 Explore my work below.
               </p>
 
               <div class="cards">
+
                 <div class="card">
                   <div class="icon">💻</div>
                   <h2>Task 1 – Personal Portfolio</h2>
@@ -163,7 +187,9 @@ jobs:
                     A personal portfolio website showcasing my profile,
                     skills, projects and professional journey.
                   </p>
-                  <a class="btn" href="./Task-1-Personal-Portfolio/">Explore Portfolio</a>
+                  <a class="btn" href="./Task-1-Personal-Portfolio/">
+                    Explore Portfolio
+                  </a>
                 </div>
 
                 <div class="card">
@@ -173,13 +199,29 @@ jobs:
                     An interactive task manager to organize tasks,
                     priorities, deadlines and productivity.
                   </p>
-                  <a class="btn" href="./Task-2-TaskFlow/">Explore TaskFlow</a>
+                  <a class="btn" href="./Task-2-TaskFlow/">
+                    Explore TaskFlow
+                  </a>
                 </div>
+
+                <div class="card">
+                  <div class="icon">🌦️</div>
+                  <h2>Task 3 – WeatherScope</h2>
+                  <p>
+                    A weather dashboard providing current conditions,
+                    a five-day forecast and interactive weather maps.
+                  </p>
+                  <a class="btn" href="./Task-3-Weather-App/">
+                    Explore WeatherScope
+                  </a>
+                </div>
+
               </div>
 
               <footer>
                 Developed during the Datheon Full Stack Web Development Internship
               </footer>
+
             </div>
           </body>
           </html>
