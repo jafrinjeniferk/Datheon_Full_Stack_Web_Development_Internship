@@ -1,95 +1,109 @@
 # 💻 Datheon – Full Stack Web Development Internship
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Internship-Full%20Stack%20Web%20Development-blueviolet?style=for-the-badge](https://img.shields.io/badge/Internship-Full%20Stack%20Web%20Development-blueviolet?style=for-the-badge)" alt="Internship">   \<img src="[https://img.shields.io/badge/Projects-4-success?style=for-the-badge](https://img.shields.io/badge/Projects-4-success?style=for-the-badge)" alt="Four Projects">   \<img src="[https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)" alt="Completed"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Internship-Full%20Stack%20Web%20Development-blueviolet?style=for-the-badge" alt="Internship">
+  <img src="https://img.shields.io/badge/Projects-4-success?style=for-the-badge" alt="Four Projects">
+  <img src="https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge" alt="Completed">
+</p>
 
-## 👋 About
+## 📌 Repository Overview
 
-This repository contains the projects I developed as part of my **Full Stack Web Development Internship at Datheon**.
+This repository contains four web development projects completed as part of the **Datheon Full Stack Web Development Internship**. Each project focuses on practical application development, responsive UI design, interactive functionality, and modern web technologies.
 
-Throughout this internship, I worked on building interactive, responsive, and user-friendly web applications while strengthening my skills in frontend development, JavaScript, API integration, application design, and deployment.
+## 🚀 Projects
 
-Each task focuses on a different aspect of web development, from creating a personal portfolio to developing a functional e-commerce experience.
+### 1. Personal Portfolio Website
 
-## 🚀 Internship Projects
+A responsive personal portfolio website designed to present professional information, technical skills, projects, achievements, and contact details through a clean and engaging interface.
 
-### 1. Personal Portfolio
+**Key Features**
+- Responsive and modern user interface
+- Profile and introduction section
+- Technical skills showcase
+- Projects and achievements section
+- Contact information and social links
 
-A personal portfolio website designed to showcase my profile, technical skills, projects, achievements, and professional journey.
+**Technologies:** HTML, CSS, JavaScript
 
-**Highlights:**
+**Project Directory:** `Task-1-Personal-Portfolio`
 
-- Responsive portfolio layout
-- Profile and skills sections
-- Project showcase
-- Contact and professional links
-
-**Folder:** `Task-1-Personal-Portfolio`
-
-[View Project](./Task-1-Personal-Portfolio/)
+[📂 Explore Personal Portfolio](./Task-1-Personal-Portfolio/)
 
 ---
 
 ### 2. TaskFlow – Task Management Application
 
-An interactive task management application designed to help users organize their daily activities, manage priorities, and track productivity.
+TaskFlow is an interactive task management application that helps users organize daily activities, manage priorities, and monitor task progress through a structured dashboard.
 
-**Highlights:**
+**Key Features**
+- Add, edit, and delete tasks
+- Organize tasks based on priorities
+- Track task status and completion
+- Manage deadlines and daily activities
+- Interactive and responsive dashboard
 
-- Create and manage tasks
-- Organize task priorities
-- Track deadlines and progress
-- User-friendly interface
+**Technologies:** HTML, CSS, JavaScript
 
-**Folder:** `Task-2-TaskFlow`
+**Project Directory:** `Task-2-TaskFlow`
 
-[View Project](./Task-2-TaskFlow/)
+[📂 Explore TaskFlow](./Task-2-TaskFlow/)
 
 ---
 
 ### 3. WeatherScope – Weather Forecast Application
 
-A weather dashboard that provides weather information and forecasts through API integration.
+WeatherScope is a weather dashboard that retrieves and displays weather information through API integration, helping users explore current weather conditions and upcoming forecasts.
 
-**Highlights:**
-
-- Current weather information
+**Key Features**
+- Search and view weather information
+- Display current weather conditions
 - Five-day weather forecast
 - Interactive weather maps
-- Responsive dashboard interface
+- Dynamic weather information
+- Responsive dashboard design
 
-**Folder:** `Task-3-Weather-App`
+**Technologies:** HTML, CSS, JavaScript, Weather API
 
-[View Project](./Task-3-Weather-App/)
+**Project Directory:** `Task-3-Weather-App`
+
+[📂 Explore WeatherScope](./Task-3-Weather-App/)
 
 ---
 
 ### 4. Cartly – E-Commerce Store
 
-A responsive e-commerce frontend that provides an online shopping experience with product browsing, cart management, wishlist functionality, and checkout.
+Cartly is a responsive e-commerce frontend that provides an interactive online shopping experience. It allows users to explore products, manage their wishlist and shopping cart, and complete a checkout flow.
 
-**Highlights:**
+**Key Features**
+- Dynamic product listing using FakeStoreAPI
+- Product categories and filtering
+- Product details and ratings
+- Shopping cart with quantity management
+- Wishlist management
+- User registration and login interface
+- Checkout with Cash on Delivery
+- Order history and confirmation
+- Light and dark theme support
+- Local storage for demo data persistence
 
-- Product listing and category filtering
-- Product details
-- Shopping cart and quantity management
-- Wishlist functionality
-- User login and registration interface
-- Checkout and order history
-- Light and dark themes
+**Technologies:** HTML, CSS, JavaScript, FakeStoreAPI, LocalStorage
 
-**Folder:** `Task-4-Ecommerce-Store`
+**Project Directory:** `Task-4-Ecommerce-Store`
 
-[View Project](./Task-4-Ecommerce-Store/)
+[📂 Explore Cartly](./Task-4-Ecommerce-Store/)
 
-## 🛠️ Technologies Used
+---
 
-The projects use different technologies depending on their requirements.
+## 🛠️ Technologies & Tools
 
-- **Frontend:** HTML5, CSS3, JavaScript
-- **Frameworks and Libraries:** React (where applicable)
-- **API Integration:** REST APIs and FakeStoreAPI
-- **Tools:** Visual Studio Code, Git, GitHub
-- **Deployment:** GitHub Pages and GitHub Actions
+| Category | Technologies |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript |
+| API Integration | REST APIs, FakeStoreAPI |
+| Data Persistence | LocalStorage |
+| Development | Visual Studio Code |
+| Version Control | Git, GitHub |
+| Deployment | GitHub Pages, GitHub Actions |
 
 ## 📂 Repository Structure
 
@@ -111,33 +125,16 @@ Datheon-GitHub/
 └── README.md
 ```
 
-## 🌐 Live Demo
+## 🌐 Live Projects
 
-Explore all four internship projects through the deployed website:
-
-[**Visit My Datheon Internship Projects**](https://jafrinjeniferk.github.io/Datheon_Full_Stack_Web_Development_Internship/)
-
-## 🎯 Learning Outcomes
-
-Through these projects, I gained practical experience in:
-
-- Building responsive web interfaces
-- Writing and organizing JavaScript
-- Working with APIs and dynamic data
-- Implementing interactive application features
-- Managing projects using Git and GitHub
-- Deploying websites using GitHub Pages and GitHub Actions
-
-## 👩‍💻 About Me
-
-**Jafrin Jenifer K**
-B.Tech Information Technology Student
-
-- GitHub: [@jafrinjeniferk](https://github.com/jafrinjeniferk)
-- LinkedIn: [Jafrin Jenifer K](https://www.linkedin.com/in/jafrinjeniferk/)
+<p align="center">
+  <a href="https://jafrinjeniferk.github.io/Datheon_Full_Stack_Web_Development_Internship/">
+    <img src="https://img.shields.io/badge/🚀_Explore_All_Four_Projects-Live_Demo-6366f1?style=for-the-badge" alt="Explore Live Projects">
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>Built with 💜 as part of my Datheon Full Stack Web Development Internship.\</b>
-\</p>
+<p align="center">
+  **Four Projects. One Repository. Practical Web Development Experience.**
+</p>
