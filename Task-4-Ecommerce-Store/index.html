@@ -1,0 +1,617 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cartly - Discover products, shop your favorites and enjoy a seamless shopping experience.">
+    <title>Cartly | Discover. Shop. Enjoy.</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Announcement -->
+    <div class="announcement-bar">
+        <p>✨ Welcome to Cartly — Discover something you love!</p>
+        <span>Free shipping on orders over $100</span>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="navbar">
+
+            <a href="#" class="logo">
+                Cartly<span>.</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#categories" class="nav-link">Categories</a>
+                <a href="#products" class="nav-link">Shop</a>
+                <a href="#about" class="nav-link">About</a>
+            </nav>
+
+            <div class="header-actions">
+
+
+                <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Change theme">
+                    ☾
+                </button>
+
+                <button class="icon-btn" id="wishlistBtn" aria-label="Wishlist" title="Wishlist">
+                    ♡
+                    <span class="icon-count" id="wishlistCount">0</span>
+                </button>
+
+                <button class="icon-btn cart-header-btn" id="cartBtn" aria-label="Shopping cart" title="Shopping cart">
+                    🛒
+                    <span class="icon-count" id="cartCount">0</span>
+                </button>
+
+                <div class="account-area">
+                    <button class="account-btn" id="accountBtn">Login</button>
+                    <div class="account-dropdown" id="accountDropdown">
+                        <a href="#" id="profileLink">My Profile</a>
+                        <a href="#" id="ordersLink">My Orders</a>
+                        <a href="#" id="logoutBtn">Logout</a>
+                    </div>
+                </div>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                    ☰
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Home / Hero -->
+        <section class="hero-section" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">YOUR EVERYDAY SHOPPING DESTINATION</span>
+
+                <h1>
+                    Find your next
+                    <span>favorite thing.</span>
+                </h1>
+
+                <p>
+                    Explore thoughtfully selected products, discover new
+                    favorites and enjoy a shopping experience made for you.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#products" class="primary-btn">Explore Collection <span>→</span></a>
+                    <a href="#categories" class="secondary-btn">Browse Categories</a>
+                </div>
+
+                <div class="hero-trust">
+                    <div class="trust-item">
+                        <strong>20+</strong>
+                        <span>Products</span>
+                    </div>
+                    <div class="trust-divider"></div>
+                    <div class="trust-item">
+                        <strong>4.5★</strong>
+                        <span>Quality picks</span>
+                    </div>
+                    <div class="trust-divider"></div>
+                    <div class="trust-item">
+                        <strong>Easy</strong>
+                        <span>Shopping</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-image-main">
+                    <div class="hero-image-placeholder">
+                        <span>✦</span>
+                        <p>DISCOVER YOUR STYLE</p>
+                    </div>
+                </div>
+
+                <div class="floating-card floating-card-one">
+                    <span>✦</span>
+                    <div>
+                        <strong>Curated for you</strong>
+                        <small>Find something special</small>
+                    </div>
+                </div>
+
+                <div class="floating-card floating-card-two">
+                    <strong>Shop smarter.</strong>
+                    <small>Live your style.</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits -->
+        <section class="benefits-section">
+            <div class="benefit-item">
+                <span>🚚</span>
+                <div>
+                    <strong>Free Shipping</strong>
+                    <p>On orders above $100</p>
+                </div>
+            </div>
+
+            <div class="benefit-item">
+                <span>🔒</span>
+                <div>
+                    <strong>Secure Checkout</strong>
+                    <p>Demo checkout experience</p>
+                </div>
+            </div>
+
+            <div class="benefit-item">
+                <span>↩</span>
+                <div>
+                    <strong>Easy Returns</strong>
+                    <p>Simple return information</p>
+                </div>
+            </div>
+
+            <div class="benefit-item">
+                <span>💬</span>
+                <div>
+                    <strong>Customer Support</strong>
+                    <p>We're here to help</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories-section section-container" id="categories">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE THE COLLECTION</span>
+                    <h2>Shop by category<span>.</span></h2>
+                    <p>Discover products across the categories you love.</p>
+                </div>
+
+                <a href="#products" class="text-link">View all products →</a>
+            </div>
+
+            <div class="category-grid">
+
+                <button class="category-card category-electronics" data-category="electronics">
+                    <div class="category-art">🎧</div>
+                    <div class="category-info">
+                        <span>01 / TECH & GADGETS</span>
+                        <h3>Electronics</h3>
+                        <p>Explore collection →</p>
+                    </div>
+                </button>
+
+                <button class="category-card category-jewelry" data-category="jewelery">
+                    <div class="category-art">💎</div>
+                    <div class="category-info">
+                        <span>02 / TIMELESS DETAILS</span>
+                        <h3>Jewelry</h3>
+                        <p>Explore collection →</p>
+                    </div>
+                </button>
+
+                <button class="category-card category-men" data-category="men's clothing">
+                    <div class="category-art">👔</div>
+                    <div class="category-info">
+                        <span>03 / EVERYDAY STYLE</span>
+                        <h3>Men's Fashion</h3>
+                        <p>Explore collection →</p>
+                    </div>
+                </button>
+
+                <button class="category-card category-women" data-category="women's clothing">
+                    <div class="category-art">👗</div>
+                    <div class="category-info">
+                        <span>04 / STYLE & ELEGANCE</span>
+                        <h3>Women's Fashion</h3>
+                        <p>Explore collection →</p>
+                    </div>
+                </button>
+
+            </div>
+        </section>
+
+        <!-- Products -->
+        <section class="products-section section-container" id="products">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">THE CARTLY COLLECTION</span>
+                    <h2>Find your favorites<span>.</span></h2>
+                    <p>Explore our collection and find something you love.</p>
+                </div>
+
+                <span class="product-count" id="productCount">Loading products...</span>
+            </div>
+
+            <div class="product-toolbar">
+
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-category="all">All Products</button>
+                    <button class="filter-tab" data-category="electronics">Electronics</button>
+                    <button class="filter-tab" data-category="jewelery">Jewelry</button>
+                    <button class="filter-tab" data-category="men's clothing">Men</button>
+                    <button class="filter-tab" data-category="women's clothing">Women</button>
+                </div>
+
+                <div class="sort-wrapper">
+                    <label for="sortFilter">Sort by</label>
+                    <select id="sortFilter">
+                        <option value="default">Featured</option>
+                        <option value="low-high">Price: Low to High</option>
+                        <option value="high-low">Price: High to Low</option>
+                        <option value="rating">Top Rated</option>
+                        <option value="name">Name: A to Z</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="loading-state" id="loading">
+                <div class="loader"></div>
+                <p>Finding something special for you...</p>
+            </div>
+
+            <div class="product-grid" id="productContainer"></div>
+
+            <div class="empty-state" id="emptyMessage" hidden>
+                <span>🔎</span>
+                <h3>No products found</h3>
+                <p>Try another search or category.</p>
+                <button class="primary-btn" id="clearFiltersBtn">Clear filters</button>
+            </div>
+
+        </section>
+
+        <!-- Promo -->
+        <section class="promo-section section-container" id="about">
+            <div class="promo-content">
+                <span class="eyebrow">A LITTLE SOMETHING FOR YOU</span>
+                <h2>Good finds.<br>Great feelings.</h2>
+                <p>
+                    From everyday essentials to special finds,
+                    discover products worth adding to your collection.
+                </p>
+                <a href="#products" class="primary-btn">Start Exploring →</a>
+            </div>
+            <div class="promo-art">
+                <span>✧</span>
+                <div class="promo-circle"></div>
+                <strong>YOUR<br>STYLE.<br>YOUR<br>CHOICE.</strong>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="#home" class="logo">Cartly<span>.</span></a>
+                <p>Discover products you'll love. Shopping made simple.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Explore</h4>
+                <a href="#home">Home</a>
+                <a href="#categories">Categories</a>
+                <a href="#products">Shop</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Your Account</h4>
+                <a href="#" id="footerProfileLink">My Profile</a>
+                <a href="#" id="footerOrdersLink">My Orders</a>
+                <a href="#" id="footerWishlistLink">Wishlist</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Information</h4>
+                <a href="#about">About Cartly</a>
+                <a href="#about">Shipping Information</a>
+                <a href="#about">Return Policy</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Cartly. All rights reserved.</p>
+            <p>Designed with care ✦</p>
+        </div>
+    </footer>
+
+    <!-- Cart overlay -->
+    <div class="overlay" id="cartOverlay"></div>
+
+    <!-- Shopping cart drawer -->
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+
+        <div class="drawer-header">
+            <div>
+                <span class="eyebrow">YOUR SELECTION</span>
+                <h2>Your Cart <span id="drawerCartCount">(0)</span></h2>
+            </div>
+            <button class="close-btn" id="closeCartBtn" aria-label="Close cart">×</button>
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-empty" id="cartEmpty">
+            <span>🛍️</span>
+            <h3>Your cart is waiting</h3>
+            <p>Looks like you haven't added anything yet.</p>
+            <button class="primary-btn" id="continueShoppingBtn">Explore Products</button>
+        </div>
+
+        <div class="cart-summary" id="cartSummary">
+
+            <div class="summary-line">
+                <span>Subtotal</span>
+                <strong id="subtotal">$0.00</strong>
+            </div>
+
+            <div class="summary-line">
+                <span>Tax (10%)</span>
+                <strong id="tax">$0.00</strong>
+            </div>
+
+            <div class="summary-line">
+                <span>Shipping</span>
+                <strong id="shipping">$0.00</strong>
+            </div>
+
+            <div class="summary-line summary-total">
+                <span>Total</span>
+                <strong id="total">$0.00</strong>
+            </div>
+
+            <p class="shipping-note" id="shippingNote">Free shipping on orders above $100.</p>
+
+            <button class="checkout-btn" id="checkoutBtn">
+                Proceed to Checkout →
+            </button>
+
+            <p class="demo-note">Demo shopping experience · No real payment processed</p>
+        </div>
+
+    </aside>
+
+    <!-- Login / Signup Modal -->
+    <div class="modal-overlay" id="authModal">
+        <div class="modal auth-modal">
+
+            <button class="close-btn modal-close" id="closeAuthBtn">×</button>
+
+            <div class="modal-heading">
+                <span class="eyebrow">WELCOME TO CARTLY</span>
+                <h2 id="authTitle">Welcome back<span>.</span></h2>
+                <p id="authDescription">Sign in to continue your shopping experience.</p>
+            </div>
+
+            <div class="auth-tabs">
+                <button class="auth-tab active" id="loginTab">Login</button>
+                <button class="auth-tab" id="signupTab">Create Account</button>
+            </div>
+
+            <form id="authForm">
+
+                <div class="form-group" id="nameGroup" hidden>
+                    <label for="authName">Full Name</label>
+                    <input type="text" id="authName" placeholder="Enter your name">
+                </div>
+
+                <div class="form-group">
+                    <label for="authEmail">Email Address</label>
+                    <input type="email" id="authEmail" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="authPassword">Password</label>
+                    <div class="password-field">
+                        <input type="password" id="authPassword" placeholder="Enter password" required minlength="6">
+                        <button type="button" class="password-toggle" id="passwordToggle">Show</button>
+                    </div>
+                </div>
+
+                <p class="form-message" id="authMessage"></p>
+
+                <button type="submit" class="primary-btn full-btn" id="authSubmitBtn">Login →</button>
+
+            </form>
+
+            <p class="demo-note">Demo authentication using browser storage only.</p>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal checkout-modal">
+
+            <button class="close-btn modal-close" id="closeCheckoutBtn">×</button>
+
+            <div class="modal-heading">
+                <span class="eyebrow">ALMOST THERE</span>
+                <h2>Complete your order<span>.</span></h2>
+                <p>Enter your delivery information. Pay safely when your order arrives.</p>
+            </div>
+
+            <form id="checkoutForm">
+
+                <h3 class="form-section-title">Delivery Details</h3>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="customerName">Full Name</label>
+                        <input type="text" id="customerName" required placeholder="Your name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerEmail">Email</label>
+                        <input type="email" id="customerEmail" required placeholder="you@example.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerPhone">Phone Number</label>
+                        <input type="tel" id="customerPhone" required placeholder="Phone number">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerCity">City</label>
+                        <input type="text" id="customerCity" required placeholder="City">
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="customerAddress">Delivery Address</label>
+                        <textarea id="customerAddress" required placeholder="House number, street and area"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerState">State</label>
+                        <input type="text" id="customerState" required placeholder="State">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customerZip">Postal Code</label>
+                        <input type="text" id="customerZip" required placeholder="Postal code">
+                    </div>
+                </div>
+
+                <h3 class="form-section-title">Payment Method</h3>
+
+                <div class="cod-option">
+                    <span class="cod-icon">💵</span>
+                    <span>
+                        <strong>Cash on Delivery</strong>
+                        <small>Pay when your order arrives. No online payment required.</small>
+                    </span>
+                    <span class="cod-selected">Selected</span>
+                </div>
+
+                <div class="checkout-total">
+                    <span>Amount to pay</span>
+                    <strong id="checkoutTotal">$0.00</strong>
+                </div>
+
+                <p class="form-message" id="checkoutMessage"></p>
+
+                <button type="submit" class="checkout-btn">Place Order →</button>
+
+                <p class="demo-note">This is a demo store. Payment is collected on delivery.</p>
+
+            </form>
+        </div>
+    </div>
+
+    <!-- Order Success -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal success-modal">
+
+            <div class="success-icon">✓</div>
+
+            <span class="eyebrow">ORDER CONFIRMED</span>
+            <h2>Thank you for shopping!</h2>
+
+            <p>Your demo order has been placed successfully.</p>
+
+            <div class="success-order-details">
+                <span>Order ID</span>
+                <strong id="successOrderId">#CARTLY0001</strong>
+            </div>
+
+            <div class="success-order-details">
+                <span>Order Total</span>
+                <strong id="successOrderTotal">$0.00</strong>
+            </div>
+
+            <button class="primary-btn full-btn" id="viewOrderBtn">View My Orders →</button>
+            <button class="secondary-btn full-btn" id="continueAfterOrderBtn">Continue Shopping</button>
+
+        </div>
+    </div>
+
+    <!-- Account / Orders Modal -->
+    <div class="modal-overlay" id="accountModal">
+        <div class="modal account-modal">
+
+            <button class="close-btn modal-close" id="closeAccountBtn">×</button>
+
+            <div class="modal-heading">
+                <span class="eyebrow">YOUR CARTLY SPACE</span>
+                <h2 id="accountModalTitle">My Account<span>.</span></h2>
+                <p id="accountModalDescription">Manage your shopping activity.</p>
+            </div>
+
+            <div class="account-tabs">
+                <button class="account-tab active" data-account-tab="profile">Profile</button>
+                <button class="account-tab" data-account-tab="orders">My Orders</button>
+                <button class="account-tab" data-account-tab="wishlist">Wishlist</button>
+            </div>
+
+            <div id="profileSection" class="account-content">
+
+                <div class="profile-avatar" id="profileAvatar">C</div>
+
+                <form id="profileForm">
+                    <div class="form-group">
+                        <label for="profileName">Full Name</label>
+                        <input type="text" id="profileName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="profileEmail">Email Address</label>
+                        <input type="email" id="profileEmail" disabled>
+                    </div>
+
+                    <p class="form-message" id="profileMessage"></p>
+                    <button type="submit" class="primary-btn full-btn">Save Changes</button>
+                </form>
+
+            </div>
+
+            <div id="ordersSection" class="account-content" hidden>
+                <div id="orderHistory"></div>
+            </div>
+
+            <div id="accountWishlistSection" class="account-content" hidden>
+                <div id="accountWishlist"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Order Details Modal -->
+    <div class="modal-overlay" id="orderDetailsModal">
+        <div class="modal order-details-modal">
+
+            <button class="close-btn modal-close" id="closeOrderDetailsBtn">×</button>
+
+            <div class="modal-heading">
+                <span class="eyebrow">ORDER INFORMATION</span>
+                <h2>Order details<span>.</span></h2>
+            </div>
+
+            <div id="orderDetailsContent"></div>
+
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="toast" id="toast">
+        <span id="toastIcon">✓</span>
+        <p id="toastMessage">Added successfully!</p>
+    </div>
+
+</body>
+</html>
