@@ -10,9 +10,9 @@
 
 This repository contains four web development projects completed as part of the **Datheon Full Stack Web Development Internship**. Each project focuses on practical application development, responsive UI design, interactive functionality, and modern web technologies.
 
-## 🚀 Projects
+## 🚀 Internship Projects
 
-### 1. Personal Portfolio Website
+### 1. 💻 Personal Portfolio Website
 
 A responsive personal portfolio website designed to present professional information, technical skills, projects, achievements, and contact details through a clean and engaging interface.
 
@@ -23,15 +23,15 @@ A responsive personal portfolio website designed to present professional informa
 - Projects and achievements section
 - Contact information and social links
 
-**Technologies:** HTML, CSS, JavaScript
+**Technologies:** HTML5, CSS3, JavaScript
 
 **Project Directory:** `Task-1-Personal-Portfolio`
 
-[📂 Explore Personal Portfolio](./Task-1-Personal-Portfolio/)
+**Links:** [📂 Source Code](./Task-1-Personal-Portfolio/) | [🌐 Live Demo](https://jafrinjeniferk.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-1-Personal-Portfolio/)
 
 ---
 
-### 2. TaskFlow – Task Management Application
+### 2. 📝 TaskFlow – Task Management Application
 
 TaskFlow is an interactive task management application that helps users organize daily activities, manage priorities, and monitor task progress through a structured dashboard.
 
@@ -42,15 +42,15 @@ TaskFlow is an interactive task management application that helps users organize
 - Manage deadlines and daily activities
 - Interactive and responsive dashboard
 
-**Technologies:** HTML, CSS, JavaScript
+**Technologies:** HTML5, CSS3, JavaScript
 
 **Project Directory:** `Task-2-TaskFlow`
 
-[📂 Explore TaskFlow](./Task-2-TaskFlow/)
+**Links:** [📂 Source Code](./Task-2-TaskFlow/) | [🌐 Live Demo](https://jafrinjeniferk.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-2-TaskFlow/)
 
 ---
 
-### 3. WeatherScope – Weather Forecast Application
+### 3. 🌦️ WeatherScope – Weather Forecast Application
 
 WeatherScope is a weather dashboard that retrieves and displays weather information through API integration, helping users explore current weather conditions and upcoming forecasts.
 
@@ -62,15 +62,15 @@ WeatherScope is a weather dashboard that retrieves and displays weather informat
 - Dynamic weather information
 - Responsive dashboard design
 
-**Technologies:** HTML, CSS, JavaScript, Weather API
+**Technologies:** HTML5, CSS3, JavaScript, Weather API
 
 **Project Directory:** `Task-3-Weather-App`
 
-[📂 Explore WeatherScope](./Task-3-Weather-App/)
+**Links:** [📂 Source Code](./Task-3-Weather-App/) | [🌐 Live Demo](https://jafrinjeniferk.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-3-Weather-App/)
 
 ---
 
-### 4. Cartly – E-Commerce Store
+### 4. 🛍️ Cartly – E-Commerce Store
 
 Cartly is a responsive e-commerce frontend that provides an interactive online shopping experience. It allows users to explore products, manage their wishlist and shopping cart, and complete a checkout flow.
 
@@ -86,11 +86,11 @@ Cartly is a responsive e-commerce frontend that provides an interactive online s
 - Light and dark theme support
 - Local storage for demo data persistence
 
-**Technologies:** HTML, CSS, JavaScript, FakeStoreAPI, LocalStorage
+**Technologies:** HTML5, CSS3, JavaScript, FakeStoreAPI, LocalStorage
 
 **Project Directory:** `Task-4-Ecommerce-Store`
 
-[📂 Explore Cartly](./Task-4-Ecommerce-Store/)
+**Links:** [📂 Source Code](./Task-4-Ecommerce-Store/) | [🌐 Live Demo](https://jafrinjeniferk.github.io/Datheon_Full_Stack_Web_Development_Internship/Task-4-Ecommerce-Store/)
 
 ---
 
@@ -125,16 +125,20 @@ Datheon-GitHub/
 └── README.md
 ```
 
-## 🌐 Live Projects
+## 🌐 Explore All Four Projects
 
 <p align="center">
   <a href="https://jafrinjeniferk.github.io/Datheon_Full_Stack_Web_Development_Internship/">
-    <img src="https://img.shields.io/badge/🚀_Explore_All_Four_Projects-Live_Demo-6366f1?style=for-the-badge" alt="Explore Live Projects">
+    <img src="https://img.shields.io/badge/🚀_EXPLORE_ALL_FOUR_PROJECTS-LIVE_DEMO-6366f1?style=for-the-badge" alt="Explore All Four Projects">
   </a>
 </p>
+
+**Complete Project Collection:** [Datheon Internship – Live Website](https://jafrinjeniferk.github.io/Datheon_Full_Stack_Web_Development_Internship/)
+
+**GitHub Repository:** [View All Source Code](https://github.com/jafrinjeniferk/Datheon_Full_Stack_Web_Development_Internship)
 
 ---
 
 <p align="center">
-  **Four Projects. One Repository. Practical Web Development Experience.**
+  <b>Four Projects. One Repository. Practical Web Development Experience.</b>
 </p>
